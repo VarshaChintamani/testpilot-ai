@@ -1,0 +1,394 @@
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  background: #0b1020;
+  color: #f8fafc;
+}
+
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 18px;
+  background: #10182b;
+  border-right: 1px solid #253047;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 42px;
+}
+
+.brand-avatar.MuiAvatar-root {
+  background: #635bdb;
+  border-radius: 10px;
+}
+
+.brand-subtitle {
+  color: #94a3b8;
+  font-size: 11px !important;
+}
+
+.nav-heading {
+  color: #64748b;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+  margin-bottom: 12px !important;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px;
+  border-radius: 8px;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.nav-item:hover {
+  background: #202b43;
+}
+
+.nav-item.active {
+  background: #292b55;
+  color: #a5b4fc;
+}
+
+.nav-label {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+.sidebar-divider.MuiDivider-root {
+  border-color: #253047;
+  margin-bottom: 16px;
+}
+
+.settings-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.assistant-card {
+  padding: 16px;
+  margin-top: 16px;
+  border-radius: 10px;
+  background: #1b2640;
+}
+
+.assistant-icon {
+  color: #a5b4fc;
+}
+
+.muted-text {
+  color: #94a3b8 !important;
+  font-size: 12px !important;
+  line-height: 1.7 !important;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 36px;
+  overflow-x: hidden;
+}
+
+.page-header,
+.recent-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.page-header {
+  margin-bottom: 28px;
+}
+
+.page-title {
+  font-size: 30px !important;
+  font-weight: 800 !important;
+  margin-bottom: 5px !important;
+}
+
+.primary-button.MuiButton-root {
+  background: #635bdb;
+  text-transform: none;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 10px 20px;
+}
+
+.primary-button.MuiButton-root:hover {
+  background: #5148c8;
+}
+
+.welcome-banner {
+  padding: 28px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  background: linear-gradient(110deg, #292b60, #182b49);
+  border: 1px solid #39416d;
+}
+
+.banner-label {
+  color: #c4b5fd;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+
+.banner-description {
+  color: #cbd5e1;
+  font-size: 13px !important;
+  margin-top: 8px !important;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.stat-card.MuiCard-root,
+.panel-card.MuiCard-root {
+  background: #141e32;
+  color: #f8fafc;
+  border: 1px solid #26334b;
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+.stat-content.MuiCardContent-root {
+  padding: 22px;
+}
+
+.stat-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-title {
+  color: #94a3b8;
+  font-size: 12px !important;
+}
+
+.stat-value {
+  font-size: 32px !important;
+  font-weight: 800 !important;
+  margin-top: 14px !important;
+  margin-bottom: 6px !important;
+}
+
+.performance-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.section-title {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  margin-bottom: 5px !important;
+}
+
+.progress-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.success-progress.MuiLinearProgress-root {
+  height: 9px;
+  border-radius: 5px;
+  background: #29354b;
+}
+
+.success-progress .MuiLinearProgress-bar {
+  background: #34d399;
+  border-radius: 5px;
+}
+
+.performance-stats {
+  display: flex;
+  gap: 42px;
+  margin-top: 26px;
+}
+
+.performance-stats > div {
+  min-width: 55px;
+}
+
+.passed-value,
+.failed-value,
+.pending-value {
+  font-size: 21px !important;
+  font-weight: 800 !important;
+  margin-bottom: 4px !important;
+}
+
+.passed-value {
+  color: #34d399;
+}
+
+.failed-value {
+  color: #fb7185;
+}
+
+.pending-value {
+  color: #fbbf24;
+}
+
+.assistant-content {
+  background: #202b47;
+  padding: 18px;
+  margin-top: 18px;
+  border-radius: 9px;
+}
+
+.secondary-button.MuiButton-root {
+  color: #a5b4fc;
+  border-color: #5555a0;
+  text-transform: none;
+  margin-top: 16px;
+}
+
+.secondary-button.MuiButton-root:hover {
+  background: #292b55;
+  border-color: #a5b4fc;
+}
+
+.recent-card {
+  overflow: hidden;
+}
+
+.text-button.MuiButton-root {
+  color: #a5b4fc;
+  text-transform: none;
+}
+
+.table-heading.MuiTableCell-root {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  border-color: #29354b;
+  white-space: nowrap;
+}
+
+.table-primary.MuiTableCell-root {
+  color: #e2e8f0;
+  font-size: 12px;
+  border-color: #29354b;
+}
+
+.table-secondary.MuiTableCell-root {
+  color: #94a3b8;
+  font-size: 12px;
+  border-color: #29354b;
+  white-space: nowrap;
+}
+
+.status-chip.MuiChip-root {
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 6px;
+}
+
+.status-chip.passed {
+  background: #123c34;
+  color: #34d399;
+}
+
+.status-chip.failed {
+  background: #48252f;
+  color: #fb7185;
+}
+
+.status-chip.running {
+  background: #493b1d;
+  color: #fbbf24;
+}
+
+.footer-text {
+  color: #64748b;
+  font-size: 11px !important;
+  text-align: center;
+  margin-top: 32px !important;
+}
+
+@media (max-width: 1100px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .main-content {
+    padding: 24px;
+  }
+
+  .performance-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .main-content {
+    padding: 16px;
+  }
+
+  .page-title {
+    font-size: 24px !important;
+  }
+
+  .page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .welcome-banner {
+    padding: 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .stat-content.MuiCardContent-root {
+    padding: 14px;
+  }
+
+  .stat-value {
+    font-size: 25px !important;
+  }
+
+  .performance-stats {
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .recent-card .MuiCardContent-root {
+    padding: 14px;
+  }
+}
